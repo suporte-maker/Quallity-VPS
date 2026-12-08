@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Manual de identidade visual e componentes digitais da Quallity Pró Saúde.">
+    <title>Fundamentos | Design System Quallity</title>
+    <link rel="icon" href="/assets/brand/favicon.png">
+    <link rel="stylesheet" href="/base.css">
+    <link rel="stylesheet" href="/design-system/manual.css">
+    <link rel="stylesheet" href="/design-system/examples.css">
+    <script type="module" src="/design-system/manual.js"></script>
+  </head>
+  <body><a class="skip" href="#painel-atual">Pular para o conteúdo</a>
+    <div class="workspace">
+      <aside class="rail" id="rail">
+        <div class="rail-top"><a class="rail-logo" href="/" aria-label="Quallity Pró Saúde, início"><img class="dark-logo"
+              src="/assets/brand/negativa.png" alt="Quallity Pró Saúde" sizes="113px" srcset="/assets/responsivas/brand/negativa-144.webp 144w, /assets/responsivas/brand/negativa-288.webp 288w, /assets/responsivas/brand/negativa-576.webp 576w, /assets/responsivas/brand/negativa-1152.webp 1152w"><img class="light-logo" src="/assets/brand/color.png"
+              alt="Quallity Pró Saúde" sizes="113px" srcset="/assets/responsivas/brand/color-144.webp 144w, /assets/responsivas/brand/color-288.webp 288w, /assets/responsivas/brand/color-576.webp 576w, /assets/responsivas/brand/color-1152.webp 1152w"></a><button id="collapse" aria-label="Recolher menu" title="Recolher menu"
+            aria-expanded="true"><svg class="icon" aria-hidden="true">
+              <use href="/assets/icones.svg#panel"></use>
+            </svg></button></div>
+        <nav class="chapters" aria-label="Navegação principal" id="chapters"></nav><a class="return-link" href="/"
+          title="Voltar à LP"><svg class="icon" aria-hidden="true">
+            <use href="/assets/icones.svg#back"></use>
+          </svg><span>Voltar à LP</span></a>
+      </aside>
+      <div class="work">
+        <header class="bar"><button id="open-menu" aria-label="Abrir navegação" aria-controls="rail" aria-expanded="false"><svg
+              class="icon" aria-hidden="true">
+              <use href="/assets/icones.svg#menu"></use>
+            </svg></button>
+          <div><small>Manual da marca</small><strong>Design System</strong></div>
+          <div class="theme" aria-label="Escolha o tema visual" role="group"><button data-theme-mode="light"><svg class="icon"
+                aria-hidden="true">
+                <use href="/assets/icones.svg#sun"></use>
+              </svg> Claro</button><button data-theme-mode="dark"><svg class="icon" aria-hidden="true">
+                <use href="/assets/icones.svg#moon"></use>
+              </svg> Escuro</button></div>
+        </header>
+        <main id="painel-atual" class="manual-body" tabindex="-1">
+          <p class="chapter-label" id="chapter-label"></p>
+          <div id="content"></div>
+          <nav aria-label="Navegação entre páginas" id="pagination" class="pagination"></nav>
+        </main>
+      </div><button id="scrim" aria-label="Fechar navegação" hidden></button>
+    </div>
+    <p id="announcer" class="sr" aria-live="polite"></p><noscript>Ative o JavaScript para navegar nos capítulos ou <a
+        href="/assets/manual-quallity.md">baixe o manual em Markdown</a>.</noscript>
+  </body>
+</html>

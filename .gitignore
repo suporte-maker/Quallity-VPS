@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.age
+*.agekey
+*.tar
+*.tar.gz
+*.pem
+__pycache__/
+*.pyc
+backups/
+node_modules/

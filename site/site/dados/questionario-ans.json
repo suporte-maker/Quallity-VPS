@@ -1,0 +1,116 @@
+[
+  {
+    "id": "pergunta1",
+    "titulo": "O(a) Sr(a). utilizou seu plano de saúde nos últimos doze meses?",
+    "tipo": "radio",
+    "opcoes": [
+      "Sim",
+      "Não"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta2",
+    "titulo": "Com o preço de seu plano em relação aos serviços oferecidos, ou seja, com o custo-benefício:",
+    "tipo": "radio",
+    "opcoes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "NS"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta3",
+    "titulo": "Com a qualidade do serviço prestado pelos hospitais, consultórios e clínicas credenciados pelo seu plano:",
+    "tipo": "radio",
+    "opcoes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "NS"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta4",
+    "titulo": "Os prazos para autorização de exames, consultas e outros procedimentos cobertos pelo seu plano:",
+    "tipo": "radio",
+    "opcoes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "NS"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta5",
+    "titulo": "A facilidade em se comunicar com a operadora pelos canais de atendimento que ela oferece, como por exemplo, telefone e e-mail.",
+    "tipo": "radio",
+    "opcoes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "NS"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta6",
+    "titulo": "Ainda na escala de \"1\" a \"5\" atribua uma nota para avaliação geral do seu plano de saúde:",
+    "tipo": "radio",
+    "opcoes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "NS"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta7",
+    "titulo": "Os serviços oferecidos pelo seu plano superaram as suas expectativas?",
+    "tipo": "radio",
+    "opcoes": [
+      "Sim",
+      "Não"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta8",
+    "titulo": "O(a) Sr(a) recomendaria seu plano de saúde:",
+    "tipo": "radio",
+    "opcoes": [
+      "Sim",
+      "Não"
+    ],
+    "obrigatorio": false
+  },
+  {
+    "id": "pergunta9",
+    "titulo": "Como você classifica seu estado de saúde atual?",
+    "tipo": "text",
+    "opcoes": [],
+    "obrigatorio": true
+  },
+  {
+    "id": "pergunta10",
+    "titulo": "Qual a sua escolaridade?",
+    "tipo": "text",
+    "opcoes": [],
+    "obrigatorio": true
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "beneficiary": [
+    {
+      "label": "Portal do beneficiário",
+      "icon": "usuario",
+      "href": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=20",
+      "primary": true
+    },
+    {
+      "label": "Cancelamento",
+      "icon": "usuarios",
+      "href": "/cancelamento/",
+      "portal": "https://portal.quallityprosaude.com.br/cancelamento",
+      "backup": "/contatos/#institucional"
+    },
+    {
+      "label": "Questionário ANS",
+      "icon": "lista",
+      "href": "/questionario-ans/"
+    },
+    {
+      "label": "Manual de Contratação",
+      "icon": "manual",
+      "href": "/assets/documentos/manuais/manual-de-contratacao.pdf"
+    },
+    {
+      "label": "Reajuste",
+      "icon": "grafico",
+      "href": "/reajustes/"
+    },
+    {
+      "label": "Normas ANS",
+      "icon": "documento",
+      "href": "https://www.gov.br/ans/pt-br/centrais-de-conteudo/publicacoes"
+    },
+    {
+      "label": "Como acessar o App",
+      "icon": "celular",
+      "href": "https://drive.google.com/file/d/1vYZzGwxVVAD1n9wJsKJieGRhZr_-Wa45/view?pli=1",
+      "backup": "/manuais/"
+    },
+    {
+      "label": "Passo a passo telemedicina",
+      "icon": "mensagem",
+      "href": "/telemedicina/"
+    },
+    {
+      "label": "Sou beneficiário",
+      "icon": "usuario",
+      "href": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=20"
+    },
+    {
+      "label": "Segunda via de boleto",
+      "icon": "boleto",
+      "href": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=20",
+      "backup": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=20"
+    },
+    {
+      "label": "Imposto de Renda (IR)",
+      "icon": "imposto",
+      "href": "https://webplan.platinumbeneficios.srv.br/"
+    },
+    {
+      "label": "Programas de Saúde (NAC)",
+      "icon": "saude",
+      "href": "/nac/"
+    },
+    {
+      "label": "Rede credenciada e demais serviços relevantes",
+      "icon": "rede",
+      "href": "https://facgeo.quallity.srv.br/"
+    },
+    {
+      "label": "Sou beneficiário (odonto)",
+      "icon": "dente",
+      "href": "/planos/odontologico/",
+      "backup": "/contato/",
+      "detail": "O XD não documenta um portal de autenticação exclusivo para o beneficiário odontológico. Oferecer área do plano odontológico e canal de atendimento."
+    }
+  ],
+  "partner": [
+    {
+      "label": "Acesso Empresa",
+      "icon": "empresa",
+      "href": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=24"
+    },
+    {
+      "label": "Acesso Credenciado",
+      "icon": "credenciado",
+      "href": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=22"
+    },
+    {
+      "label": "Acesso Corretor",
+      "icon": "usuario",
+      "href": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=25"
+    },
+    {
+      "label": "Plataforma Quallity",
+      "icon": "quallity",
+      "href": "https://quallityprosaude.planium.io/web/"
+    }
+  ]
+}

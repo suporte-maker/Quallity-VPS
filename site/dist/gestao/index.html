@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Gestão do portal | Quallity Pró Saúde</title><link rel="icon" href="/assets/brand/favicon.png"><link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/gestao/painel.css"><script type="module" src="/gestao/painel.js"></script></head>
+<body>
+<header class="top"><div><a href="/" aria-label="Quallity Pró Saúde, início"><img src="/assets/brand/color.png" sizes="110px" srcset="/assets/responsivas/brand/color-144.webp 144w, /assets/responsivas/brand/color-288.webp 288w" alt="Quallity Pró Saúde" width="110" height="45"></a><span>Gestão do portal</span><button id="logout" hidden>Sair</button></div></header>
+<main>
+<section id="access" class="access" hidden>
+  <h1>Acesso à gestão</h1><p id="access-intro">Entre com a conta cadastrada pela administração.</p>
+  <form id="login"><label>E-mail<input name="email" type="email" placeholder="nome@empresa.com.br" autocomplete="username" required></label><label>Senha<input name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password" maxlength="200" required></label><button class="primary">Entrar</button></form>
+  <form id="activation" hidden><label>Nova senha<input name="senha" type="password" placeholder="Pelo menos 12 caracteres" autocomplete="new-password" minlength="12" maxlength="200" required></label><label>Confirme a senha<input name="confirmacao" type="password" placeholder="Repita a nova senha" autocomplete="new-password" minlength="12" maxlength="200" required></label><button class="primary">Definir senha e entrar</button></form>
+  <small id="owner-access">Para recuperar o acesso, solicite um novo convite à administração do portal.</small>
+</section>
+<section id="panel" hidden>
+  <h1>Gestão do portal</h1><p id="identity"></p>
+  <nav aria-label="Seções de gestão"><button data-tab="plantao" aria-pressed="true">Plantão</button><button data-tab="escala" aria-pressed="false">Escala mensal</button><button data-tab="banners" aria-pressed="false">Banners</button><button data-tab="usuarios" aria-pressed="false" hidden>Usuários</button></nav>
+  <section id="plantao"><h2>Corretores de plantão</h2><p>Quem estiver de plantão receberá as novas cotações no WhatsApp.</p><div id="brokers" class="records"></div>
+    <form id="broker" class="box"><h3 id="broker-title">Cadastrar corretor</h3><div class="grid"><label>Nome de atendimento<input name="nome" maxlength="80" minlength="2" required placeholder="Ex.: Ana Souza"></label><label>WhatsApp com DDD<input name="telefone" type="tel" required placeholder="(61) 99999-0000" autocomplete="tel-national"></label><label>E-mail do corretor (opcional)<input name="email" type="email" placeholder="nome@empresa.com.br" maxlength="254"></label><label>Tratamento na mensagem<select name="tratamento" required><option value="">Selecione o tratamento</option><option value="neutro">Usar somente o nome</option><option value="corretora">Corretora</option><option value="corretor">Corretor</option></select></label></div><div class="actions"><button class="primary">Salvar corretor</button><button type="button" id="cancel-edit" hidden>Cancelar edição</button></div></form>
+  </section>
+  <section id="escala" hidden>
+    <h2>Escala mensal</h2><p>Um corretor recebe as cotações do primeiro ao último dia do mês, pelo horário de Brasília. Se o próximo mês ficar sem programação, o último plantonista continua atendendo.</p>
+    <form id="schedule" class="box"><h3>Programar plantão</h3>
+      <div class="grid"><label>Mês de atendimento<input type="month" name="mes" required placeholder="AAAA-MM" aria-describedby="ajuda-mes"></label>
+      <label>Plantonista<select name="corretor" required><option value="">Selecione o corretor</option></select></label></div>
+      <small id="ajuda-mes">Escolha o mês atual ou um mês futuro.</small><div class="actions"><button class="primary">Salvar programação</button></div>
+    </form>
+    <h3>Meses programados</h3><div id="schedule-list" class="records"></div>
+  </section>
+  <section id="banners" hidden>
+    <h2>Banners da página inicial</h2><p>Os banners visíveis aparecem no site na ordem desta lista.</p>
+    <button class="primary" type="button" id="new-banner">Criar banner</button>
+    <div id="banner-list" class="records"></div>
+    <form id="banner-form" class="box" hidden><h3 id="banner-title">Novo banner</h3>
+      <label>Formato do banner<select name="formato" required><option value="">Selecione o formato</option><option value="texto" selected>Imagem com texto e botões</option><option value="imagem">Somente imagem</option></select></label>
+      <label id="banner-destino" hidden>Link do banner<input name="destino" type="text" placeholder="/simule-seu-plano/ ou https://..." maxlength="1000" aria-describedby="ajuda-destino" disabled><small id="ajuda-destino">Use uma página do portal ou um endereço HTTPS externo. Links externos abrem em nova aba.</small></label>
+      <div class="grid" id="banner-textos"><label>Título<textarea name="titulo" placeholder="Título exibido no banner" maxlength="120" required minlength="2" rows="2"></textarea></label>
+      <label>Texto de apoio (opcional)<textarea name="texto" placeholder="Descreva a campanha em poucas palavras" maxlength="240" rows="2"></textarea></label></div>
+      <img id="banner-preview" class="preview" alt="" hidden>
+      <div class="grid"><label>Imagem<input type="file" name="imagem" accept="image/jpeg,image/png,image/webp" aria-describedby="ajuda-arte"></label>
+      <label><span id="descricao-label">Descrição acessível da imagem</span><input name="descricao" placeholder="Descreva o que aparece na imagem" minlength="2" maxlength="180" required></label></div>
+      <small id="ajuda-arte">Escolha uma imagem horizontal JPG, PNG ou WebP de até 12 MB. Durante a edição, deixe o campo vazio para usar a imagem atual.</small>
+      <div class="grid" id="banner-botoes"><label>Texto do primeiro botão (opcional)<input name="rotulo1" placeholder="Ex.: Quero cotar" maxlength="45"></label><label>Destino do primeiro botão<input name="url1" placeholder="/simule-seu-plano/ ou https://..." maxlength="1000"></label>
+      <label>Texto do segundo botão (opcional)<input name="rotulo2" placeholder="Ex.: Conheça o programa" maxlength="45"></label><label>Destino do segundo botão<input name="url2" placeholder="/programas/ ou https://..." maxlength="1000"></label></div>
+      <label>Publicação<select name="visibilidade" required><option value="">Selecione a visibilidade</option><option value="visivel">Visível no site</option><option value="oculto">Oculto</option></select></label>
+      <div class="actions"><button class="primary">Salvar banner</button><button type="button" id="banner-cancel">Cancelar</button><button type="button" id="restore-art" hidden>Usar imagem original</button></div>
+    </form>
+  </section>
+  <section id="usuarios" hidden><h2>Usuários do painel</h2><div id="accounts" class="records"></div>
+    <form id="invite" class="box"><h3 id="invite-title">Convidar usuário</h3><div class="grid"><label>Nome<input name="nome" placeholder="Nome de atendimento" minlength="2" maxlength="80" required></label><label>E-mail<input name="email" type="email" placeholder="nome@empresa.com.br" maxlength="254" required></label><label>Perfil<select name="papel" required><option value="">Selecione o perfil</option><option value="editor">Editor de plantão e banners</option><option value="admin">Administrador total</option></select></label></div><div class="actions"><button class="primary">Gerar convite</button><button type="button" id="cancel-invite" hidden>Cancelar</button></div>
+    <div id="delivery" hidden><label>Link individual de ativação<input id="invite-link" placeholder="Link de uso único" readonly></label><button type="button" id="copy">Copiar link</button><small>Envie este link diretamente à pessoa convidada. Use-o antes da expiração definida no Supabase.</small></div></form>
+  </section>
+</section>
+<p role="status" aria-live="polite" id="status">Carregando…</p>
+</main>
+
+</body></html>

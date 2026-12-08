@@ -1,0 +1,18 @@
+# Opcional para uma VPS que já possui Traefik e um resolvedor TLS.
+services:
+  site:
+    ports: !reset []
+    networks:
+      - edge
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: "${TRAEFIK_NETWORK:?Informe a rede Docker do Traefik}"
+      traefik.http.routers.quallity-vps.rule: "Host(`${SITE_HOST:?Informe o domínio sem protocolo}`)"
+      traefik.http.routers.quallity-vps.entrypoints: "${TRAEFIK_ENTRYPOINT:-websecure}"
+      traefik.http.routers.quallity-vps.tls: "true"
+      traefik.http.routers.quallity-vps.tls.certresolver: "${TRAEFIK_RESOLVER:?Informe o resolvedor existente}"
+      traefik.http.services.quallity-vps.loadbalancer.server.port: "8080"
+networks:
+  edge:
+    external: true
+    name: "${TRAEFIK_NETWORK:?Informe a rede Docker do Traefik}"

@@ -1,0 +1,52 @@
+name: Validar instalação e migração
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  integracao:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar ambiente descartável
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y age
+          python3 scripts/init-env.py
+          docker compose config --quiet
+          pw=$(openssl rand -hex 24)
+          echo "::add-mask::$pw"
+          echo "SMOKE_PASSWORD=$pw" >> "$GITHUB_ENV"
+      - name: Subir o site e o Supabase
+        run: docker compose up -d --build --wait --wait-timeout 350
+      - name: Conferir acesso e armazenamento
+        run: |
+          printf '%s\n' "$SMOKE_PASSWORD" | python3 scripts/create-admin.py --password-stdin operador@example.test
+          python3 .github/checks/stack.py write
+      - name: Recriar apenas o site
+        run: |
+          db=$(docker compose ps -q db)
+          start=$(docker inspect --format '{{.State.StartedAt}}' "$db")
+          docker compose up -d --no-deps --no-build --force-recreate --wait site
+          test "$db" = "$(docker compose ps -q db)"
+          test "$start" = "$(docker inspect --format '{{.State.StartedAt}}' "$db")"
+          python3 .github/checks/stack.py read
+      - name: Migrar para outro projeto Docker e verificar conteúdo
+        run: |
+          age-keygen -o "$RUNNER_TEMP/identidade" 2>/dev/null
+          age-keygen -y "$RUNNER_TEMP/identidade" > "$RUNNER_TEMP/destinatarios"
+          python3 scripts/transfer.py backup "$RUNNER_TEMP/copia" --recipients "$RUNNER_TEMP/destinatarios" --keep-stopped
+          git worktree add --detach "$RUNNER_TEMP/destino" HEAD
+          cd "$RUNNER_TEMP/destino"
+          export COMPOSE_PROJECT_NAME=quallity-restaurada
+          python3 scripts/transfer.py restore "$RUNNER_TEMP/copia" --identity "$RUNNER_TEMP/identidade"
+          docker compose up -d --no-build --wait --wait-timeout 350
+          python3 .github/checks/stack.py read
+      - name: Estado dos serviços em caso de falha
+        if: failure()
+        run: |
+          docker compose ps -a || true
+          if [ -f "$RUNNER_TEMP/destino/.env" ]; then
+            cd "$RUNNER_TEMP/destino"
+            COMPOSE_PROJECT_NAME=quallity-restaurada docker compose ps -a
+          fi

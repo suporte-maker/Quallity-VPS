@@ -1,0 +1,110 @@
+[
+  {
+    "ano": 2025,
+    "base": 2024,
+    "nota": "0,5689",
+    "dimensoes": {
+      "IDQS": "0,5086",
+      "IDGA": "0,5962",
+      "IDSM": "0,4860",
+      "IDGR": "0,9163"
+    },
+    "documentos": [
+      {
+        "title": "Consultar a Quallity na listagem da ANS (PDF, página 16)",
+        "url": "/assets/documentos/idss/idss-2025-ans.pdf#page=16"
+      }
+    ],
+    "ans": "https://www.gov.br/ans/pt-br/assuntos/informacoes-e-avaliacoes-de-operadoras/programa-de-qualificacao-de-operadoras/qualificacao-ans"
+  },
+  {
+    "ano": 2024,
+    "base": 2023,
+    "nota": "0,6087",
+    "dimensoes": {
+      "IDQS": "0,6409",
+      "IDGA": "0,5946",
+      "IDSM": "0,4600",
+      "IDGR": "1,0000"
+    },
+    "documentos": [
+      {
+        "title": "Consultar a Quallity na listagem da ANS (PDF, página 7)",
+        "url": "/assets/documentos/idss/idss-2024-ans.pdf#page=7"
+      }
+    ],
+    "ans": "https://www.gov.br/ans/pt-br/assuntos/informacoes-e-avaliacoes-de-operadoras/programa-de-qualificacao-de-operadoras/qualificacao-ans"
+  },
+  {
+    "ano": 2023,
+    "base": 2022,
+    "nota": "0,6262",
+    "dimensoes": {
+      "IDQS": "0,7956",
+      "IDGA": "0,5317",
+      "IDSM": "0,4285",
+      "IDGR": "0,9946"
+    },
+    "documentos": [
+      {
+        "title": "Consultar a Quallity na listagem da ANS (PDF, página 7)",
+        "url": "/assets/documentos/idss/idss-2023-ans.pdf#page=7"
+      }
+    ],
+    "ans": "https://www.gov.br/ans/pt-br/assuntos/informacoes-e-avaliacoes-de-operadoras/programa-de-qualificacao-de-operadoras/qualificacao-ans"
+  },
+  {
+    "ano": 2022,
+    "base": 2021,
+    "nota": "0,7046",
+    "dimensoes": {
+      "IDQS": "0,7125",
+      "IDGA": "0,4263",
+      "IDSM": "0,8963",
+      "IDGR": "0,9409"
+    },
+    "documentos": [
+      {
+        "title": "Consultar a Quallity na listagem da ANS (PDF, página 6)",
+        "url": "/assets/documentos/idss/idss-2022-ans.pdf#page=6"
+      }
+    ],
+    "ans": "https://www.gov.br/ans/pt-br/assuntos/informacoes-e-avaliacoes-de-operadoras/programa-de-qualificacao-de-operadoras/qualificacao-ans"
+  },
+  {
+    "ano": 2021,
+    "base": 2020,
+    "nota": "0,7146",
+    "dimensoes": {
+      "IDQS": "0,7776",
+      "IDGA": "0,5166",
+      "IDSM": "0,7833",
+      "IDGR": "0,9135"
+    },
+    "documentos": [
+      {
+        "title": "Consultar a Quallity na listagem da ANS (PDF, página 7)",
+        "url": "/assets/documentos/idss/idss-2021-ans.pdf#page=7"
+      }
+    ],
+    "ans": "https://www.gov.br/ans/pt-br/assuntos/informacoes-e-avaliacoes-de-operadoras/programa-de-qualificacao-de-operadoras/qualificacao-ans"
+  },
+  {
+    "ano": 2020,
+    "base": 2019,
+    "nota": "0,6168",
+    "dimensoes": {
+      "IDQS": "0,8013",
+      "IDGA": "0,5880",
+      "IDSM": "0,3666",
+      "IDGR": "0,9004"
+    },
+    "documentos": [
+      {
+        "title": "Consultar a Quallity na listagem da ANS (PDF, página 7)",
+        "url": "/assets/documentos/idss/idss-2020-ans.pdf#page=7"
+      }
+    ],
+    "ans": "https://www.gov.br/ans/pt-br/assuntos/informacoes-e-avaliacoes-de-operadoras/programa-de-qualificacao-de-operadoras/qualificacao-ans"
+  }
+]

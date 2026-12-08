@@ -1,0 +1,293 @@
+@font-face {
+  font-family: Lato;
+  src: url('/assets/fonts/lato-regular.woff') format('woff');
+  font-weight: 400;
+  font-display: swap
+}
+
+@font-face {
+  font-family: Lato;
+  src: url('/assets/fonts/lato-bold.woff') format('woff');
+  font-weight: 700;
+  font-display: swap
+}
+
+:root {
+  --space-4: .25rem;
+  --space-8: .5rem;
+  --space-12: .75rem;
+  --space-16: 1rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.4, 0, .2, 1);
+  --motion-feedback: 180ms var(--ease-out);
+  --motion-panel: 280ms var(--ease-out);
+  --motion-banner-duration: 400ms;
+  --control-size: 3rem;
+  --card-padding: var(--space-24);
+  --container-gap: var(--space-24);
+  --section-space: var(--space-64);
+  --vermelho: #ff0016;
+  --marca: #ba202f;
+  --coral: #fc7174;
+  --neve: #f7f7f7;
+  --preto: #080808;
+  --radius: 30px;
+  --pill: 999px;
+  --font: Lato, Arial, sans-serif;
+  color-scheme: light
+}
+
+@media (max-width: 700px) {
+  :root {
+    --container-gap: var(--space-16);
+    --section-space: var(--space-48);
+  }
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+body {
+  margin: 0;
+  font: 400 1rem/1.45 var(--font);
+  color: var(--preto);
+  background: #fff
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit
+}
+
+a {
+  color: inherit
+}
+
+button,
+a,
+summary,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent
+}
+
+button,
+summary {
+  cursor: pointer
+}
+
+button {
+  color: inherit
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2977da;
+  outline-offset: 4px
+}
+
+button:disabled {
+  cursor: not-allowed
+}
+
+img {
+  max-width: 100%;
+  display: block
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0
+}
+
+button {
+  background: none;
+  border: 0
+}
+
+svg.icon {
+  display: inline-block;
+  width: 1.4em;
+  height: 1.4em;
+  flex: none;
+  vertical-align: middle
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap
+}
+
+.skip {
+  position: fixed;
+  top: -8rem;
+  left: 1rem;
+  z-index: 100;
+  padding: var(--space-12) var(--space-16);
+  background: white;
+  color: black
+}
+
+.skip:focus {
+  top: 1rem
+}
+
+[hidden] {
+  display: none !important
+}
+
+dialog {
+  border: 0;
+  border-radius: 24px;
+  color: var(--text, #111);
+  background: var(--panel, #fff);
+  max-width: min(480px, 92vw);
+  width: 100%;
+  padding: var(--space-32);
+  box-shadow: 0 24px 100px #0004
+}
+
+dialog::backdrop {
+  background: #15101388
+}
+
+dialog h2 {
+  margin: var(--space-12) 0;
+  font-size: 1.65rem
+}
+
+dialog p {
+  margin: var(--space-12) 0 var(--space-16)
+}
+
+dialog .dismiss {
+  display: grid;
+  place-items: center;
+  float: right;
+  width: var(--control-size);
+  height: var(--control-size);
+  border: 1px solid var(--line, #ddd);
+  border-radius: 50%
+}
+
+dialog a.link-row {
+  display: block;
+  padding: var(--space-12) 0;
+  border-bottom: 1px solid #ddd;
+  text-decoration: none
+}
+
+dialog a.link-row:hover {
+  text-decoration: underline
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  dialog {
+    opacity: 0;
+    translate: 0 .375rem;
+    transition: opacity var(--motion-feedback), translate var(--motion-panel),
+      display var(--motion-panel) allow-discrete, overlay var(--motion-panel) allow-discrete;
+  }
+  dialog[open] {opacity: 1; translate: 0 0}
+  dialog::backdrop {
+    opacity: 0;
+    transition: opacity var(--motion-feedback), display var(--motion-panel) allow-discrete,
+      overlay var(--motion-panel) allow-discrete;
+  }
+  dialog[open]::backdrop {opacity: 1}
+  @starting-style {
+    dialog[open] {opacity: 0; translate: 0 .375rem}
+    dialog[open]::backdrop {opacity: 0}
+  }
+}
+
+body:has(dialog[open]) {
+  overflow: hidden
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important
+  }
+}
+
+/* Native scrollbars keep the user's width and scrolling preferences. */
+:root {
+  --scroll-thumb: var(--marca);
+  --scroll-track: #f5edef;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+:root[data-theme="dark"] {
+  --scroll-track: #10090b;
+}
+@supports not (scrollbar-color: red white) {
+  ::-webkit-scrollbar {width: .75rem; height: .75rem}
+  ::-webkit-scrollbar-track {background-color: var(--scroll-track)}
+  ::-webkit-scrollbar-thumb {
+    background: var(--scroll-thumb);
+    border: 2px solid var(--scroll-track);
+    border-radius: var(--pill);
+  }
+}
+@media (forced-colors: active) {
+  :root {scrollbar-color:auto}
+}
+
+.toast-stack {
+  position:fixed; z-index:100; inset:auto max(var(--space-16),env(safe-area-inset-right)) auto auto;
+  top:max(var(--space-16),env(safe-area-inset-top)); display:grid; align-content:start; gap:var(--space-8);
+  width:min(24rem,calc(100% - 2 * var(--space-16))); max-height:54vh; max-height:54dvh;
+  overflow-x:hidden; overflow-y:auto; overscroll-behavior:contain; pointer-events:none;
+  text-align:left; color-scheme:light;
+}
+.toast-stack:empty {display:none}
+.toast {
+  --state:#245ba5; --wash:#eff5fd; position:relative; min-width:0; overflow:hidden;
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:start; gap:var(--space-12);
+  padding:var(--space-12); padding-bottom:var(--space-16); border:1px solid #d8d3d4; border-inline-start:.3rem solid var(--state);
+  border-radius:12px; color:#241f20; background:var(--wash); pointer-events:auto;
+}
+.toast[data-type="sucesso"] {--state:#176548;--wash:#eef9f3}
+.toast[data-type="atencao"] {--state:#805405;--wash:#fff7e5}
+.toast[data-type="erro"] {--state:#a31d32;--wash:#fff0f2}
+.toast>svg {margin-top:.15rem;color:var(--state);stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.toast-track {position:absolute; inset:auto 0 0; height:3px; background:var(--wash); pointer-events:none}
+.toast-track > span {display:block; width:100%; height:100%; background:var(--state); transform-origin:left center}
+@media (forced-colors:active) {.toast-track > span {background:CanvasText; forced-color-adjust:none}}
+.toast strong {color:var(--state)}
+.toast p {margin:var(--space-4) 0 0;font:400 1rem/1.4 var(--font);overflow-wrap:anywhere}
+.toast button {display:grid;place-items:center;width:var(--control-size);height:var(--control-size);padding:0;color:#35292c;border-radius:50%}
+.toast button:hover {background:#0000000b}
+.toast button:focus-visible {outline-offset:-3px}
+@media (prefers-reduced-motion:no-preference) {
+  .toast {animation:entrada-aviso var(--motion-panel) both}
+  @keyframes entrada-aviso {from{opacity:0;transform:translateX(.75rem)}to{opacity:1;transform:none}}
+}

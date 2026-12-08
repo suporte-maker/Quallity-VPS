@@ -1,0 +1,163 @@
+{
+  "contact": {
+    "phone": "(61) 3044-4448",
+    "phoneHref": "tel:+556130444448",
+    "email": "contato.nac@quallityprosaude.com.br",
+    "hours": "De segunda a sexta, das 8h30 às 17h30."
+  },
+  "action": {
+    "label": "Quero participar",
+    "href": "#inscricao"
+  },
+  "name": "Quallity +Lev",
+  "title": "A sua vida com mais equilíbrio.",
+  "logo": "lev-marca.webp",
+  "image": "lev-hero.webp",
+  "imageAlt": "Participantes usando as camisetas oficiais do Quallity +Lev e segurando garrafas de água.",
+  "intro": {
+    "title": "O que é o Quallity +Lev?",
+    "image": "lev-acompanhamento.webp",
+    "imageAlt": "Participante do programa ao ar livre.",
+    "action": {
+      "label": "Quero participar",
+      "href": "#inscricao"
+    },
+    "copy": "Programa de prevenção e controle da obesidade para os beneficiários da Quallity. A equipe oferece orientação e acompanhamento para a adoção de hábitos que favoreçam a saúde e o bem-estar."
+  },
+  "purpose": {
+    "title": "Compreendendo a obesidade",
+    "copy": "A obesidade é uma condição crônica que afeta a saúde e a qualidade de vida. Diversos fatores contribuem para seu desenvolvimento."
+  },
+  "causes": {
+    "title": "Principais causas",
+    "items": [
+      {
+        "title": "Genéticas",
+        "copy": "A predisposição genética pode influenciar o metabolismo e o ganho de peso."
+      },
+      {
+        "title": "Ambientais",
+        "copy": "Hábitos alimentares e oportunidades para atividade física também influenciam o peso."
+      },
+      {
+        "title": "Psicológicas",
+        "copy": "Fatores emocionais podem afetar o comportamento alimentar."
+      },
+      {
+        "title": "Metabólicas",
+        "copy": "Condições hormonais podem contribuir para o ganho de peso."
+      },
+      {
+        "title": "Sociais",
+        "copy": "O acesso a alimentos saudáveis e a espaços para atividade física conta."
+      }
+    ]
+  },
+  "notice": {
+    "title": "Atenção",
+    "copy": "A obesidade está associada a problemas cardiovasculares, respiratórios, hepáticos e musculoesqueléticos, diabetes e alguns tipos de câncer."
+  },
+  "benefits": {
+    "title": "Veja os benefícios exclusivos do programa",
+    "action": {
+      "label": "Quero participar",
+      "href": "#inscricao"
+    },
+    "items": [
+      "Conteúdo com orientações, dicas e estratégias.",
+      "Educação alimentar e nutricional.",
+      "Descontos na rede de farmácias Drogasil, Raia e Univers.",
+      "Concierge para agendamento de consultas e exames.",
+      "Grupo de apoio on-line.",
+      "Eventos, sorteios e atividades do programa."
+    ]
+  },
+  "steps": {
+    "title": "Como participar do Quallity +Lev",
+    "items": [
+      {
+        "title": "Reflita sobre sua jornada de saúde",
+        "copy": "O programa atende beneficiários de 18 a 68 anos que estejam acima do peso e queiram adotar hábitos mais saudáveis."
+      },
+      {
+        "title": "Inscreva-se no programa",
+        "copy": "Preencha o formulário com seus dados."
+      },
+      {
+        "title": "Conclua a pesquisa de autoavaliação",
+        "copy": "A equipe enviará por e-mail o questionário para personalizar seu acompanhamento."
+      },
+      {
+        "title": "Agende sua avaliação médica",
+        "copy": "Uma entrevista médica ajuda a identificar suas metas e a definir um plano individualizado."
+      },
+      {
+        "title": "Confirme sua participação no portal",
+        "copy": "Após a validação da inscrição, você receberá um e-mail para finalizar o cadastro."
+      }
+    ]
+  },
+  "form": {
+    "id": "inscricao",
+    "method": "post",
+    "action": "https://quallityprosaude63249.activehosted.com/proc.php",
+    "hidden": {
+      "u": "3",
+      "f": "3",
+      "s": "",
+      "c": "0",
+      "m": "0",
+      "act": "sub",
+      "v": "2",
+      "or": "74de8642-e9de-4ddc-9f4a-c58d112172a2"
+    },
+    "fields": [
+      {
+        "type": "radio",
+        "name": "field[8]",
+        "label": "É beneficiário da Quallity?",
+        "placeholder": "Escolha a opção que corresponde ao seu vínculo com a Quallity.",
+        "choices": [
+          "Sim",
+          "Ainda Não"
+        ],
+        "required": true
+      },
+      {
+        "type": "text",
+        "name": "fullname",
+        "label": "Nome completo",
+        "placeholder": "Ex.: Maria da Silva",
+        "autocomplete": "name",
+        "required": true
+      },
+      {
+        "type": "text",
+        "name": "field[9]",
+        "label": "Número da carteirinha",
+        "placeholder": "Digite o número impresso na carteirinha",
+        "autocomplete": "off",
+        "required": true
+      },
+      {
+        "type": "tel",
+        "name": "phone",
+        "label": "Telefone",
+        "placeholder": "Ex.: (61) 99999-0000",
+        "autocomplete": "tel",
+        "required": true
+      },
+      {
+        "type": "email",
+        "name": "email",
+        "label": "E-mail",
+        "placeholder": "Ex.: nome@exemplo.com.br",
+        "autocomplete": "email",
+        "required": true
+      }
+    ],
+    "submitLabel": "Enviar",
+    "official": "https://quallityprosaude63249.ac-page.com/maislev"
+  },
+  "contactTitle": "Tem dúvidas sobre o Quallity +Lev?"
+}

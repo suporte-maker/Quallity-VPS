@@ -1,0 +1,761 @@
+.chapter-examples {
+  color: var(--text);
+  min-width: 0;
+}
+
+.chapter-examples [hidden] {
+  display: none !important
+}
+
+.chapter-examples .qx-note,
+.chapter-examples .qx-intro,
+.chapter-examples small {
+  color: var(--muted)
+}
+
+.chapter-examples .qx-note {
+  margin: var(--space-8) 0 var(--space-24);
+  font-size: .925rem;
+}
+
+.chapter-examples .qx-section {
+  margin: var(--space-32) 0 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.chapter-examples .qx-section>h2 {
+  margin: 0 0 var(--space-12);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  color: var(--text);
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+
+.chapter-examples h3,
+.chapter-examples p {
+  margin: var(--space-8) 0 var(--space-16)
+}
+
+.chapter-examples h3 {
+  font-size: 1.06rem;
+  line-height: 1.35;
+  color: var(--text)
+}
+
+.chapter-examples p {
+  font-size: 1rem;
+  line-height: 1.6
+}
+
+.chapter-examples small {
+  font-size: .875rem;
+  display: inline-block
+}
+
+.chapter-examples .qx-card,
+.chapter-examples .qx-empty {
+  padding: var(--card-padding);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 1.1rem;
+  min-width: 0;
+}
+
+.chapter-examples .qx-card>:last-child,
+.chapter-examples .qx-empty p:last-of-type {
+  margin-bottom: 0
+}
+
+.chapter-examples .qx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--container-gap);
+  align-items: stretch
+}
+
+.chapter-examples .qx-grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr))
+}
+
+.chapter-examples .qx-grid.four {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr))
+}
+
+.chapter-examples label {
+  display: grid;
+  gap: var(--space-8);
+  margin: var(--space-8) 0 var(--space-12);
+  font-size: .95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  min-width: 0
+}
+
+.chapter-examples label small {
+  font-weight: 400
+}
+
+.chapter-examples input:not([type=checkbox],[type=radio]),
+.chapter-examples textarea,
+.chapter-examples select {
+  min-height: var(--control-size);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: var(--space-12) var(--space-12);
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 400;
+}
+
+.chapter-examples input:disabled {
+  opacity: .68
+}
+
+.chapter-examples input:is([type=checkbox],[type=radio]) {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--accent)
+}
+
+.chapter-examples textarea {
+  min-height: 5.5rem;
+  resize: vertical
+}
+
+.chapter-examples input::placeholder,
+.chapter-examples textarea::placeholder {
+  color: var(--muted);
+  opacity: 1
+}
+
+.chapter-examples .qx-check {
+  min-height: var(--control-size);
+  display: flex;
+  align-items: center;
+  gap: var(--space-8)
+}
+
+.chapter-examples button:focus-visible,
+.chapter-examples a:focus-visible,
+.chapter-examples input:focus-visible,
+.chapter-examples select:focus-visible,
+.chapter-examples textarea:focus-visible,
+.chapter-examples summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px
+}
+
+.chapter-examples .qx-row,
+.chapter-examples .qx-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8);
+  margin: var(--space-12) 0 var(--space-16)
+}
+
+.chapter-examples .qx-btn,
+.chapter-examples .qx-calendar button,
+.chapter-examples .qx-email-menu button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-size);
+  padding: var(--space-8) var(--space-16);
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 650;
+  line-height: 1.15;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  background: var(--panel);
+}
+
+.chapter-examples .qx-btn:hover,
+.chapter-examples .qx-calendar button:hover,
+.chapter-examples .qx-email-menu button:hover {
+  border-color: var(--accent);
+  background: var(--soft)
+}
+
+.chapter-examples .qx-btn[aria-pressed=true],
+.chapter-examples .qx-calendar button[aria-pressed=true],
+.chapter-examples .qx-email-menu button[aria-pressed=true] {
+  border-color: var(--accent);
+  background: var(--soft);
+  color: var(--text)
+}
+
+.chapter-examples .qx-btn.primary {
+  border-color: #9d1730;
+  background: #a91b34;
+  color: white
+}
+
+.chapter-examples .qx-badge {
+  display: inline-block;
+  align-self: start;
+  width: max-content;
+  max-width: 100%;
+  padding: var(--space-4) var(--space-12);
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--text);
+  font-size: .8rem
+}
+
+.chapter-examples .qx-icon {
+  display: block;
+  width: 1.6rem;
+  height: 1.6rem;
+  color: var(--accent)
+}
+
+.chapter-examples .qx-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr));
+  gap: var(--space-8);
+  margin: var(--space-16) 0
+}
+
+.chapter-examples .qx-icon-grid figure {
+  margin: 0;
+  padding: var(--space-16) var(--space-8);
+  display: grid;
+  justify-items: center;
+  gap: var(--space-8);
+  border-radius: .75rem;
+  background: var(--surface);
+  border: 1px solid var(--line)
+}
+
+.chapter-examples figcaption {
+  font-size: .82rem;
+  text-align: center
+}
+
+.chapter-examples .qx-kpi {
+  display: block;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+  color: var(--text);
+  font-weight: 650
+}
+
+.chapter-examples .qx-surface-1 {
+  background: transparent;
+  border-style: dashed
+}
+
+.chapter-examples .qx-surface-2 {
+  background: transparent;
+  border-color: transparent
+}
+
+.chapter-examples summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--text);
+  padding: var(--space-8) 0
+}
+
+.chapter-examples .qx-preview-frame {
+  box-sizing: border-box;
+  border-radius: .8rem;
+  padding: var(--space-16);
+  border: 1px solid var(--line);
+  background: var(--soft);
+  width: 100%;
+  min-height: 8rem;
+  overflow-wrap: anywhere;
+  transition: max-width var(--motion-panel)
+}
+
+.chapter-examples .qx-empty {
+  display: flex;
+  height: 100%;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-12)
+}
+
+.chapter-examples .qx-empty p {
+  color: var(--muted)
+}
+
+.chapter-examples .qx-illustration {
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  border-radius: 1rem;
+  width: 3.65rem;
+  height: 3.65rem
+}
+
+.chapter-examples .compact .qx-empty {
+  padding: var(--space-16)
+}
+
+.chapter-examples .compact .qx-illustration {
+  height: 2.25rem;
+  width: 2.25rem;
+  border-radius: .6rem
+}
+
+.chapter-examples .compact .qx-empty p {
+  font-size: .875rem;
+  margin: var(--space-4) 0
+}
+
+.chapter-examples .qx-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.chapter-examples .qx-rows li,
+.chapter-examples .qx-record {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-12) 0;
+  border-bottom: 1px solid var(--line);
+  font-size: .95rem;
+  flex-wrap: wrap
+}
+
+.chapter-examples .qx-rows li:last-child,
+.chapter-examples .qx-record:last-child {
+  border-bottom: 0
+}
+
+.chapter-examples .qx-grid .qx-badge {
+  margin-top: var(--space-4)
+}
+
+.chapter-examples .qx-chart>div {
+  display: grid;
+  grid-template-columns: minmax(6rem, .4fr) minmax(1rem, 1fr) 2rem;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-8) 0
+}
+
+.chapter-examples .qx-bar {
+  height: .7rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--soft)
+}
+
+.chapter-examples .qx-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent)
+}
+
+.chapter-examples .qx-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: var(--space-4);
+  max-width: 36rem;
+  text-align: center;
+  margin: var(--space-16) 0
+}
+
+.chapter-examples .qx-calendar strong {
+  font-size: .85rem;
+  padding-bottom: var(--space-8)
+}
+
+.chapter-examples .qx-calendar button {
+  border-radius: .45rem;
+  min-width: 0;
+  padding: var(--space-8);
+  position: relative;
+  font-size: .85rem;
+  font-weight: 400
+}
+
+.chapter-examples .qx-calendar .has-items::after {
+  content: '';
+  position: absolute;
+  bottom: .24rem;
+  width: .22rem;
+  height: .22rem;
+  border-radius: 50%;
+  background: var(--accent)
+}
+
+.chapter-examples .qx-day {
+  font-size: .92rem;
+  color: var(--muted)
+}
+
+.chapter-examples .qx-email-layout {
+  display: grid;
+  grid-template-columns: minmax(13rem, .6fr) minmax(0, 1.2fr);
+  gap: var(--space-16);
+  align-items: start
+}
+
+.chapter-examples .qx-email-menu {
+  display: grid;
+  gap: var(--space-8)
+}
+
+.chapter-examples .qx-email-menu button {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: var(--space-4);
+  text-align: left;
+  border-radius: .65rem;
+  padding: var(--space-12) var(--space-12)
+}
+
+.chapter-examples .qx-email-menu small {
+  font-weight: 400;
+  font-size: .8rem
+}
+
+.chapter-examples .qx-mail {
+  border: 1px solid var(--line);
+  border-top: .35rem solid var(--accent);
+  border-radius: .6rem;
+  padding: var(--card-padding);
+  background: var(--surface)
+}
+
+.chapter-examples .qx-mail h3 {
+  font-size: 1.5rem;
+  letter-spacing: -.03em
+}
+
+.chapter-examples .qx-mail hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: var(--space-24) 0 var(--space-16)
+}
+
+.chapter-examples .qx-mail-brand {
+  color: var(--accent);
+  font-size: 1.27rem;
+  font-style: italic;
+  margin-bottom: var(--space-24)
+}
+
+.chapter-examples .qx-mail-brand small {
+  font-size: .82rem;
+  color: inherit
+}
+
+.chapter-examples .qx-dialog {
+  box-sizing: border-box;
+  width: min(28rem, 90vw);
+  max-height: 85vh;
+  overflow: auto;
+  padding: var(--space-24);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 1rem 4rem #0003
+}
+
+.chapter-examples .qx-dialog::backdrop {
+  background: #10101488
+}
+
+.chapter-examples .qx-dialog h2 {
+  font-size: 1.35rem;
+  margin: 0 0 var(--space-16)
+}
+
+.chapter-examples .qx-dialog h3 {
+  margin: 0 0 var(--space-12)
+}
+
+.chapter-examples .qx-dialog form {
+  margin: var(--space-16) 0 0
+}
+
+.chapter-examples .qx-dialog.drawer {
+  margin: 0 0 0 auto;
+  min-height: 100dvh;
+  max-height: 100dvh;
+  border-radius: 1rem 0 0 1rem
+}
+
+.chapter-examples .qx-dialog.sheet {
+  margin: auto auto 0;
+  width: min(42rem, 100%);
+  border-radius: 1.25rem 1.25rem 0 0
+}
+
+.chapter-examples .qx-result:empty,
+.chapter-examples [data-editor-status]:empty {
+  display: none
+}
+
+@media(max-width:700px) {
+  .chapter-examples .qx-email-layout {
+    grid-template-columns: 1fr
+  }
+
+  .chapter-examples .qx-email-menu {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr))
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .chapter-examples * {
+    transition: none !important
+  }
+}
+
+.chapter-examples {
+  --qx-series-a: var(--accent);
+  --qx-series-b: #bc6b78;
+  --qx-series-c: #728198
+}
+
+.chapter-examples .qx-btn:disabled {
+  opacity: .45;
+  cursor: default
+}
+
+.chapter-examples .qx-anchor {
+  display: inline-block;
+  position: relative
+}
+
+.chapter-examples .qx-popover,
+.chapter-examples .qx-tooltip {
+  z-index: 3;
+  position: absolute;
+  left: 0;
+  top: calc(100% + .45rem);
+  width: max-content;
+  max-width: min(17rem, 75vw);
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  padding: var(--space-12);
+  box-shadow: 0 .4rem 1.5rem #0002
+}
+
+.chapter-examples .qx-tooltip {
+  font-size: .87rem;
+  pointer-events: auto;
+  line-height: 1.45
+}
+
+.chapter-examples .qx-layer-list {
+  margin: 0;
+  padding-inline-start: var(--space-24);
+  line-height: 1.9
+}
+
+.chapter-examples .qx-gallery {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr))
+}
+
+.chapter-examples .qx-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .84rem;
+  text-align: left;
+  color: var(--text)
+}
+
+.chapter-examples .qx-table caption {
+  text-align: left;
+  color: var(--muted);
+  margin: var(--space-4) 0 var(--space-8)
+}
+
+.chapter-examples .qx-table th,
+.chapter-examples .qx-table td {
+  padding: var(--space-8) var(--space-4);
+  border-bottom: 1px solid var(--line)
+}
+
+.chapter-examples .qx-table th {
+  font-weight: 600
+}
+
+.chapter-examples .qx-funnel,
+.chapter-examples .qx-legend {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-8) 0
+}
+
+.chapter-examples .qx-funnel li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-8);
+  font-size: .9rem;
+  margin: var(--space-4) 0
+}
+
+.chapter-examples .qx-funnel li div {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--accent);
+  opacity: .15;
+  border-radius: .3rem;
+  pointer-events: none
+}
+
+.chapter-examples .qx-funnel li span,
+.chapter-examples .qx-funnel li strong {
+  position: relative
+}
+
+.chapter-examples .qx-donut {
+  border-radius: 50%;
+  width: 6rem;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  margin: var(--space-12) 0
+}
+
+.chapter-examples .qx-donut strong {
+  display: grid;
+  place-items: center;
+  width: 61%;
+  height: 61%;
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--text)
+}
+
+.chapter-examples .qx-legend li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: .88rem;
+  margin: var(--space-4) 0
+}
+
+.chapter-examples .qx-key {
+  width: .75rem;
+  height: .75rem;
+  border-radius: .15rem
+}
+
+.chapter-examples .key-0 {
+  background: var(--qx-series-a)
+}
+
+.chapter-examples .key-1 {
+  background: var(--qx-series-b)
+}
+
+.chapter-examples .key-2 {
+  background: var(--qx-series-c)
+}
+
+.chapter-examples .qx-spark {
+  display: block;
+  width: 100%;
+  height: 6rem;
+  margin: var(--space-12) 0
+}
+
+.chapter-examples .qx-gauge {
+  width: 8rem;
+  aspect-ratio: 2;
+  border-radius: 8rem 8rem 0 0;
+  background: conic-gradient(from -90deg at 50% 100%, var(--accent) 0 var(--qx-fill), var(--line) var(--qx-fill) 180deg, transparent 180deg);
+  mask: radial-gradient(circle at 50% 100%, transparent 0 55%, #000 56%);
+  margin: var(--space-16) 0
+}
+
+:root {
+  --field-border: #87757b;
+  --info-ink: #184f8b;
+  --ok-ink: #176742;
+  --warn-ink: #765100;
+  --error-ink: #a71833;
+}
+
+:root[data-theme=dark] {
+  --field-border: #987f89;
+  --info-ink: #9bc9ff;
+  --ok-ink: #8be0b4;
+  --warn-ink: #f8cf78;
+  --error-ink: #ffacb7;
+}
+
+.field :is(input, select), .chapter-examples :is(input:not([type=checkbox],[type=radio]), select, textarea) {
+  min-height: var(--control-size);
+  border-color: var(--field-border);
+}
+
+.field input:focus-visible, .chapter-examples :is(input, select, textarea):focus-visible {
+  border-color: var(--accent);
+}
+
+.field input[aria-invalid=true], .chapter-examples input[aria-invalid=true] {
+  border-color: var(--error-ink);
+  box-shadow: inset 0 0 0 1px var(--error-ink);
+}
+
+.field:has([aria-invalid=true]) small, .chapter-examples small.field-error {
+  color: var(--error-ink);
+}
+
+.chapter-examples input:disabled, .chapter-examples input[readonly] {
+  background: var(--soft);
+  color: var(--muted);
+  opacity: 1;
+}
+
+.chapter-examples input:disabled { cursor: not-allowed }
+.chapter-examples input[inputmode], .qx-kpi, .qx-total { font-variant-numeric: tabular-nums }
+.chapter-examples :is([data-widget-preview], [data-file-status], [data-chat-result], .qx-record, .qx-total) { overflow-wrap: anywhere }
+.qx-values { display: grid; gap: var(--space-16) }
+.qx-values .qx-grid label, .qx-values .qx-row, .alert-panel .qx-row, .chapter-examples .alert-head p { margin: 0 }
+.qx-values .qx-grid { align-items: start }
+.qx-values .qx-grid input { font-size: 1.125rem }
+.qx-total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding: var(--space-16);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.qx-total output { font-size: 1.4rem; font-weight: 700 }
+.qx-values[aria-busy=true] { cursor: progress }
+.alert-panel { display:grid; gap:var(--space-16) }
+.chapter-examples .qx-icon-grid {gap:var(--space-12);margin-block:var(--space-24)}
+.chapter-examples .qx-icon-grid figure {padding:var(--space-16);align-content:start}
+.chapter-examples .qx-icon-grid figcaption {text-align:center;line-height:1.3;overflow-wrap:anywhere}
+.chapter-examples .qx-card > :first-child {margin-top:0}
+.chapter-examples .qx-card > .qx-row + p {margin-top:var(--space-16)}
+.chapter-examples .qx-card > .qx-grid + .qx-row {margin-top:var(--space-16)}
+
+.chapter-examples .qx-rows li>span {min-width:0;overflow-wrap:anywhere}
+
+.chapter-examples .qx-rating .qx-check { min-height: var(--control-size); padding-inline: var(--space-8); margin: 0 }

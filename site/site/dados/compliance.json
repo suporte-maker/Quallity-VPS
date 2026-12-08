@@ -1,0 +1,52 @@
+{
+  "pranchas": [
+    {"id":16,"nome":"Compliance","arquivo":"compliance.png","tamanho":[720,2286],"comentarios":0,"destinoXD":"Formulario Registro"},
+    {"id":17,"nome":"Formulario Registro","arquivo":"registro.png","tamanho":[720,1879],"comentarios":0,"destinoXD":"Mensagem de confirmação"},
+    {"id":18,"nome":"Mensagem de confirmação","arquivo":"confirmacao.png","tamanho":[720,1879],"comentarios":0,"tipo":"modal sobre o formulário","fechar":"X no alto à direita"}
+  ],
+  "compliance": {
+    "hero":"Para nós, a integridade é um dos valores corporativos mais importantes.",
+    "asset":"nac-hero.webp",
+    "layout":"Hero panorâmico 720x250 na prancha 720, retrato no lado direito e gradiente vermelho/escuro atrás do título à esquerda. Conteúdo de leitura em uma coluna, alinhado a 16,5% da largura da prancha. Cartão vermelho central no fim.",
+    "secoes":[
+      {"titulo":"Compliance","paragrafos":["O Compliance tem como propósito garantir que todas as nossas atividades sejam conduzidas com ética, integridade e conformidade com as leis, regulamentos e políticas internas.","Mais do que cumprir normas, o Compliance busca promover uma cultura de transparência, respeito e responsabilidade, fortalecendo a confiança entre colaboradores, beneficiários, parceiros e a sociedade."]},
+      {"titulo":"Comitê de Ética e Compliance","paragrafos":["O Comitê de Ética e Compliance é uma instância responsável por promover, orientar e acompanhar a aplicação das boas práticas éticas dentro da Quallity Pró Saúde.","Entre suas principais responsabilidades estão:"],"icone":"eye","itens":["Avaliar e propor medidas para a prevenção e tratamento de condutas que possam representar riscos éticos ou legais","Analisar potenciais conflitos de interesses e situações que envolvam assédio, discriminação ou corrupção","Incentivar a conscientização dos colaboradores sobre os valores e princípios institucionais","Garantir que as ações estejam alinhadas ao Programa de Integridade da Quallity."],"rodape":"Para maiores esclarecimentos, entre em contato com o Comitê de Ética e Compliance da Quallity Pró Saúde pelo e-mail compliance@quallityprosaude.com.br."},
+      {"titulo":"Documentações","paragrafos":["A base do Programa de Integridade da Quallity Pró Saúde é formada por um conjunto de documentos institucionais que orientam as ações e decisões de todos os colaboradores, líderes e parceiros.","Esses materiais refletem os valores, princípios e compromissos éticos que norteiam a atuação da Operadora nas suas diversas áreas de negócio.","Entre os principais documentos estão o Código de Ética e Conduta e o Programa de Integridade, além das Políticas e Normativos relacionados a temas como prevenção ao assédio, conflito de interesses, anticorrupção, privacidade e segurança da informação.","Essas diretrizes foram desenvolvidas para:"],"icone":"circle-check","itens":["Promover um ambiente de trabalho ético, seguro e respeitoso","Prevenir situações de risco e irregularidades","Fortalecer a transparência e a conformidade nas relações internas e externas","Apoiar a tomada de decisão responsável e alinhada aos valores da Operadora."],"rodape":"Abaixo, nossas regras e diretrizes documentadas:"},
+      {"titulo":"Canal de Denúncia","paragrafos":["O Canal de Denúncia da Quallity Pró Saúde é um instrumento essencial de transparência e integridade, criado para permitir que colaboradores, parceiros, beneficiários e o público em geral possam relatar, de forma segura e confidencial, qualquer conduta que viole os princípios éticos, as políticas internas ou a legislação vigente.","Por meio do canal, podem ser comunicadas situações como:"],"icone":"triangle-alert","itens":["Práticas de assédio moral ou sexual","Discriminação de qualquer natureza","Conflitos de interesses","Fraudes, corrupção ou favorecimentos indevidos","Descumprimento de normas internas ou legais","Qualquer outra conduta que não esteja alinhada aos valores e compromissos da Quallity Pró Saúde."],"apos":["O canal garante sigilo absoluto sobre as informações recebidas, preservando a identidade do denunciante, que pode optar por realizar a denúncia de forma anônima.","Todas as manifestações são analisadas com imparcialidade pelo Comitê de Ética e Compliance, assegurando o tratamento adequado, justo e sem retaliações."]}
+    ],
+    "documentos":[
+      {"nome":"Código de Ética e Conduta para Colaboradores","url":"/assets/documentos/compliance/codigo-de-etica-e-conduta-para-colaboradores.pdf"},
+      {"nome":"Programa de Integridade","url":"/programa-de-integridade/"},
+      {"nome":"Política de Conflito de Interesses","url":null},
+      {"nome":"Política de Integridade e Anticorrupção","url":"/assets/documentos/compliance/politica-de-integridade-e-anticorrupcao.pdf"},
+      {"nome":"Cartilha Antiassédio","url":null}
+    ],
+    "opcoesDenuncia":[
+      {"nome":"Envie sua manifestação para e-mail","valorReferencia":"centraldedenuncia@quallityprosaude.com.br"},
+      {"nome":"Registre sua manifestação no site","destinoXD":"Formulario Registro","canalOficialPublicado":"/compliance/registro/"},
+      {"nome":"Registre sua manifestação no EPA","url":null}
+    ]
+  },
+  "registro":{
+    "layout":"Coluna central de 370/720 px, títulos e radios à esquerda, inputs rosa muito claro, botão vermelho arredondado, card de anexos com borda clara e corpo centralizado.",
+    "grupos":[
+      {"titulo":"Tipo de Identificação","opcoes":["Desejo me identificar","Prefiro manter o anonimato"],"ajuda":"Se desejar se identificar:","campos":["Nome","E-mail"]},
+      {"titulo":"Local do Fato","opcoes":["Rede Credenciada/Prestador de Serviço/Terceiro (se aplicável)","Setor/Área da Operadora (se aplicável)","Outros"],"campoQuandoOutros":"Local"},
+      {"titulo":"Data ou Período do Ocorrido","tipo":"texto livre"},
+      {"titulo":"Descrição da Situação","tipo":"textarea","ajuda":"Descreva o fato com o máximo de detalhes possível. Inclua o que aconteceu, quando, onde, e quem estava envolvido."},
+      {"titulo":"Possui Evidências?","ajuda":"Se desejar, anexe documentos, prints, fotos ou outros arquivos que possam comprovar o relato.","interacao":"selecionar ou arrastar arquivos, visualizar uma lista com o nome, excluir um item, botão para o envio de anexos"},
+      {"titulo":"Categoria da Denúncia (se souber)","ajuda":"Selecione a opção que melhor descreve o fato:","opcoes":["Assédio moral ou sexual","Discriminação","Corrupção ou suborno","Conflito de interesses","Uso indevido de recursos","Fraude documental ou financeira","Violação de dados pessoais","Outros"],"campoQuandoOutros":"Categoria"},
+      {"titulo":"Deseja receber retorno sobre o andamento da apuração?","opcoes":["Sim, desejo ser informado sobre o andamento (caso tenha se identificado)","Não desejo retorno"]},
+      {"titulo":"Declaração","texto":"Declaro que as informações prestadas são verdadeiras e que compreendo que este canal deve ser utilizado com responsabilidade e boa-fé."}
+    ],
+    "acao":"Enviar"
+  },
+  "confirmacao":{
+    "icone":"check em círculo preto","fundo":"modal vermelho sobre formulário escurecido","titulo":"Obrigado pelo seu registro!","paragrafos":["O Comitê de Ética e Compliance da Quallity Pró Saúde analisará o seu relato com sigilo e independência.","Agradecemos sua colaboração para manter um ambiente íntegro e ético em nossas instituições."],"condicao":"Apenas após confirmação do recebimento real do registro pelo serviço responsável."
+  },
+  "integracoes":{
+    "canalOficial":"/compliance/registro/",
+    "camposCanalPublicado":["Deseja receber o retorno?","Nome","E-mail","Telefone","Cidade - Estado","Denúncia"],
+    "notas":"O formulário institucional encontrado tem menos campos e não mostra anexos. O XD apresenta correios da empresa e trata links EPA como itens a configurar; não foi disponibilizado endereço EPA nem URL pública específica para Política de Conflito de Interesses e Cartilha Antiassédio. Não enviar para rotas inventadas nem assumir confirmação ao escolher e-mail."
+  }
+}

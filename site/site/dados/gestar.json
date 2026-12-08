@@ -1,0 +1,159 @@
+{
+  "contact": {
+    "phone": "(61) 3044-4448",
+    "phoneHref": "tel:+556130444448",
+    "email": "contato.nac@quallityprosaude.com.br",
+    "hours": "De segunda a sexta, das 8h30 às 17h30."
+  },
+  "action": {
+    "label": "Quero participar",
+    "href": "#inscricao"
+  },
+  "name": "Quallity +Gestar",
+  "title": "Sua gestação de alto risco merece mais do que cuidado!",
+  "logo": "gestar-marca.webp",
+  "image": "gestar-hero.webp",
+  "imageAlt": "Gestante sentada com as mãos apoiadas nos pés.",
+  "intro": {
+    "title": "O que é o Quallity +Gestar?",
+    "image": "gestar-grupo.webp",
+    "imageAlt": "Grupo de gestantes em uma roda de conversa.",
+    "emphasis": "Agende sua primeira consulta gratuita com o NAC.",
+    "action": {
+      "label": "Quero meu acompanhamento",
+      "href": "#inscricao"
+    },
+    "copy": "A Quallity Pró Saúde acompanha beneficiárias com gestação de alto risco, com atendimento humanizado por uma equipe multiprofissional ao longo da gravidez."
+  },
+  "purpose": {
+    "title": "Por que o +Gestar existe?",
+    "image": "gestar-proposito.webp",
+    "imageAlt": "Gestante com as mãos sobre a barriga.",
+    "copy": "Toda gestante de alto risco merece acolhimento e orientação. O programa oferece apoio para que você se sinta acompanhada durante a gestação."
+  },
+  "benefits": {
+    "title": "Como fazemos isso?",
+    "action": {
+      "label": "Falar com o NAC agora",
+      "href": "#contato-nac"
+    },
+    "copy": "Uma equipe multiprofissional organiza seu acompanhamento, reunindo prevenção, cuidado e informação.",
+    "items": [
+      "Acesso a obstetras especializados em gestação de alto risco e acompanhamento preventivo pelo NAC.",
+      "Canal direto por WhatsApp, telefone e e-mail para esclarecer dúvidas.",
+      "Rodas de conversa, cursos e encontros com profissionais e outras gestantes.",
+      "Integração com o Quallity +Lev no pós-parto para dar continuidade ao cuidado.",
+      "Lista de sinais de alerta para consultar quando precisar."
+    ]
+  },
+  "eligibility": {
+    "title": "Quem pode participar?",
+    "emphasis": "A participação não gera custo adicional.",
+    "description": "Preencha o formulário. Nossa equipe entrará em contato para agendar sua primeira consulta.",
+    "action": {
+      "label": "Quero participar do +Gestar",
+      "href": "#inscricao"
+    },
+    "copy": "Gestantes de alto risco que sejam beneficiárias da Quallity e desejem um acompanhamento mais humanizado."
+  },
+  "steps": {
+    "title": "Como participar do Quallity +Gestar",
+    "items": [
+      {
+        "title": "Entenda por que sua gestação é especial",
+        "copy": "O programa acompanha gestações de alto risco que precisam de atenção próxima."
+      },
+      {
+        "title": "Inscreva-se no programa",
+        "copy": "Preencha o formulário para a equipe avaliar seu perfil e orientar os próximos passos."
+      },
+      {
+        "title": "Conclua sua triagem clínica",
+        "copy": "Responda ao questionário obstétrico e de saúde enviado por e-mail."
+      },
+      {
+        "title": "Agende sua avaliação multiprofissional",
+        "copy": "Médico, enfermeiro, nutricionista e psicólogo definem juntos seu plano de cuidado."
+      },
+      {
+        "title": "Confirme sua participação",
+        "copy": "Após a avaliação, você receberá a confirmação por e-mail e as instruções para acompanhar materiais, agendamentos e orientações."
+      }
+    ]
+  },
+  "form": {
+    "id": "inscricao",
+    "method": "post",
+    "action": "https://quallityprosaude63249.activehosted.com/proc.php",
+    "hidden": {
+      "u": "12",
+      "f": "12",
+      "s": "",
+      "c": "0",
+      "m": "0",
+      "act": "sub",
+      "v": "2",
+      "or": "d145b4acd9c519ad9e7a696f29f806a7"
+    },
+    "fields": [
+      {
+        "type": "radio",
+        "name": "field[8]",
+        "label": "É beneficiária da Quallity?",
+        "placeholder": "Escolha a opção que corresponde ao seu vínculo com a Quallity.",
+        "choices": [
+          "Sim",
+          "Ainda Não"
+        ],
+        "required": true
+      },
+      {
+        "type": "radio",
+        "name": "field[44]",
+        "label": "É gestante de alto risco?",
+        "placeholder": "Selecione a resposta sobre sua gestação.",
+        "choices": [
+          "Sim",
+          "Não"
+        ],
+        "required": true
+      },
+      {
+        "type": "text",
+        "name": "fullname",
+        "label": "Nome completo",
+        "placeholder": "Ex.: Maria da Silva",
+        "autocomplete": "name",
+        "required": true
+      },
+      {
+        "type": "text",
+        "name": "field[9]",
+        "label": "Número da carteirinha",
+        "placeholder": "Digite o número impresso na carteirinha",
+        "autocomplete": "off",
+        "required": true
+      },
+      {
+        "type": "tel",
+        "name": "phone",
+        "label": "Telefone",
+        "placeholder": "Ex.: (61) 99999-0000",
+        "autocomplete": "tel",
+        "required": true
+      },
+      {
+        "type": "email",
+        "name": "email",
+        "label": "E-mail",
+        "placeholder": "Ex.: nome@exemplo.com.br",
+        "autocomplete": "email",
+        "required": true
+      }
+    ],
+    "submitLabel": "Enviar",
+    "official": "https://quallityprosaude63249.ac-page.com/quallity-gestar"
+  },
+  "closing": "No Quallity +Gestar, você não caminha sozinha. Nossa equipe acompanha cada etapa da sua gestação.",
+  "contactTitle": "Tem dúvidas sobre o Quallity +Gestar?"
+}

@@ -1,0 +1,206 @@
+{
+  "name": "NAC",
+  "title": "Núcleo de Assistência aos Crônicos",
+  "image": "nac-hero.webp",
+  "imageAlt": "Colaboradora da Quallity em atendimento com o computador.",
+  "contact": {
+    "phone": "(61) 3044-4448",
+    "phoneHref": "tel:+556130444448",
+    "email": "contato.nac@quallityprosaude.com.br",
+    "hours": "De segunda a sexta, das 8h30 às 17h30."
+  },
+  "intro": {
+    "title": "Cuidando da sua saúde em todas as fases da vida.",
+    "copy": "O NAC oferece acompanhamento contínuo e personalizado aos beneficiários com doenças crônicas, condições clínicas específicas ou necessidade de monitoramento diferenciado. Uma equipe especializada elabora planos de cuidado individuais e coordena ações preventivas e assistenciais."
+  },
+  "audience": {
+    "title": "Para quem são os programas?",
+    "after": "A inclusão segue os critérios assistenciais estabelecidos pela equipe técnica.",
+    "copy": "O acompanhamento se destina a beneficiários com condições que demandam cuidado contínuo.",
+    "items": [
+      "Sobrepeso e obesidade.",
+      "Gestação de alto risco.",
+      "Doenças crônicas, como hipertensão arterial, diabetes mellitus e doenças respiratórias ou oncológicas.",
+      "Doença renal crônica.",
+      "Pacientes em processo de desospitalização.",
+      "Casos clínicos complexos ou de alta vulnerabilidade.",
+      "Crianças com condições crônicas que exigem acompanhamento especializado, como TEA, doenças respiratórias, obesidade infantil ou diabetes."
+    ]
+  },
+  "enrollment": {
+    "title": "Como participar?",
+    "after": "Após a avaliação, a equipe define o programa mais adequado às necessidades do beneficiário.",
+    "copy": "A inclusão em um dos programas pode ocorrer por meio de:",
+    "items": [
+      "Encaminhamento médico.",
+      "Identificação durante internações ou atendimentos assistenciais.",
+      "Indicação da equipe técnica da operadora.",
+      "Busca ativa do NAC, com base em critérios clínicos e assistenciais."
+    ]
+  },
+  "benefits": {
+    "title": "Quais são os benefícios?",
+    "items": [
+      "Plano individual de cuidado com acompanhamento multiprofissional.",
+      "Monitoramento contínuo e orientação para prevenir complicações.",
+      "Educação em saúde para pacientes e familiares.",
+      "Apoio à adesão ao tratamento e à qualidade de vida.",
+      "Redução de internações e atendimentos de urgência.",
+      "Coordenação do cuidado entre os profissionais envolvidos."
+    ]
+  },
+  "programs": [
+    {
+      "name": "Programa Quallity +Lev",
+      "id": "mais-lev",
+      "tone": "light",
+      "intro": "O programa de prevenção e controle da obesidade apoia a mudança de hábitos. A equipe considera aspectos alimentares, emocionais, comportamentais e sociais.",
+      "sections": [
+        {
+          "title": "Objetivos",
+          "items": [
+            "Incentivar hábitos de vida saudáveis.",
+            "Promover perda de peso de forma segura.",
+            "Acompanhar doenças associadas à obesidade.",
+            "Preparar para cirurgia bariátrica quando houver indicação clínica."
+          ]
+        },
+        {
+          "title": "Equipe multiprofissional",
+          "items": [
+            "2 nutricionistas.",
+            "1 endocrinologista.",
+            "2 psicólogos para beneficiários elegíveis à cirurgia bariátrica."
+          ]
+        },
+        {
+          "title": "O programa oferece",
+          "items": [
+            "Consultas individuais e plano alimentar personalizado.",
+            "Acompanhamento psicológico.",
+            "Educação em saúde.",
+            "Monitoramento contínuo da evolução.",
+            "Rodas de conversa, troca de experiências e orientações."
+          ]
+        }
+      ],
+      "action": {
+        "label": "Conhecer o Quallity +Lev",
+        "href": "/programas/mais-lev/"
+      }
+    },
+    {
+      "name": "Programa TEA Vida",
+      "id": "tea-vida",
+      "tone": "coral",
+      "intro": "Integrar, acolher e cuidar! O TEA Vida oferece cuidado humanizado a crianças com Transtorno do Espectro Autista e acolhimento às suas famílias.",
+      "sections": [
+        {
+          "title": "Para quem é o programa?",
+          "copy": "Beneficiários com diagnóstico de TEA em diferentes níveis de suporte que precisem de acompanhamento multiprofissional e monitoramento contínuo do plano terapêutico."
+        },
+        {
+          "title": "Como participar?",
+          "after": "A equipe do NAC acolhe a família e define um plano de acompanhamento adequado à criança.",
+          "items": [
+            "Encaminhamento médico.",
+            "Identificação da elegibilidade pela equipe técnica da Quallity Pró Saúde.",
+            "Solicitação da família ou do responsável legal, sujeita à avaliação assistencial."
+          ]
+        },
+        {
+          "title": "Quais são os benefícios?",
+          "items": [
+            "Acompanhamento multiprofissional especializado.",
+            "Monitoramento do plano terapêutico.",
+            "Acolhimento e orientação aos pais e cuidadores.",
+            "Desenvolvimento das habilidades da criança.",
+            "Promoção da inclusão, da autonomia e da qualidade de vida.",
+            "Atendimento no Espaço Terapêutico ManteVida, especializado no cuidado de crianças com TEA."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Programa Quallity +Gestar",
+      "id": "mais-gestar",
+      "tone": "light",
+      "intro": "O programa acompanha beneficiárias com gestação de alto risco. A equipe oferece acompanhamento médico especializado, suporte nutricional e apoio psicológico.",
+      "sections": [
+        {
+          "title": "Objetivos",
+          "items": [
+            "Promover uma gestação mais segura.",
+            "Garantir acompanhamento no pré-natal e no puerpério.",
+            "Reduzir riscos maternos e fetais."
+          ]
+        },
+        {
+          "title": "O programa contempla",
+          "items": [
+            "Consultas de pré-natal de alto risco.",
+            "Avaliação médica especializada.",
+            "Acompanhamento nutricional e psicológico.",
+            "Educação em saúde.",
+            "Monitoramento ao longo da gestação e até 28 dias após o parto."
+          ]
+        },
+        {
+          "title": "Equipe multiprofissional",
+          "items": [
+            "2 nutricionistas.",
+            "2 psicólogos clínicos.",
+            "3 médicos especialistas em pré-natal de alto risco, sendo 2 para consultas e 1 de referência para assistência ao parto."
+          ]
+        }
+      ],
+      "action": {
+        "label": "Conhecer o Quallity +Gestar",
+        "href": "/programas/mais-gestar/"
+      }
+    },
+    {
+      "name": "Programa de Desospitalização",
+      "id": "desospitalizacao",
+      "tone": "coral",
+      "intro": "O NAC acompanha a transição do hospital para o domicílio, promovendo a continuidade do tratamento após a alta e monitorando pessoas com múltiplas doenças, alto risco clínico ou necessidade de cuidado intensivo.",
+      "sections": [
+        {
+          "title": "Principais ações",
+          "items": [
+            "Planejamento da alta hospitalar.",
+            "Articulação com serviços de home care, quando indicado.",
+            "Coordenação de consultas de acompanhamento.",
+            "Monitoramento clínico após a alta.",
+            "Orientação ao paciente e aos familiares.",
+            "Agendamento e acompanhamento de exames de imagem.",
+            "Telemonitoramento, quando indicado."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Programa de Acompanhamento de Pacientes Renais Crônicos",
+      "id": "renais-cronicos",
+      "tone": "light",
+      "intro": "Destinado aos beneficiários com doença renal crônica em acompanhamento clínico ou terapia dialítica.",
+      "sections": [
+        {
+          "title": "Principais ações",
+          "items": [
+            "Monitoramento da evolução clínica.",
+            "Acompanhamento de exames de imagem.",
+            "Coordenação do cuidado com o nefrologista.",
+            "Orientações nutricionais e de autocuidado.",
+            "Apoio ao paciente e à família."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "title": "Nosso compromisso",
+    "emphasis": "Cuidando de você hoje para garantir mais saúde e qualidade de vida no futuro.",
+    "copy": "O NAC atua de forma integrada, preventiva e humanizada para oferecer cuidado contínuo e acolhedor, centrado nas necessidades de cada pessoa."
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"quallity-site-vps","private":true,"type":"module","scripts":{"start":"node backend/server.mjs"},"engines":{"node":">=24"}}

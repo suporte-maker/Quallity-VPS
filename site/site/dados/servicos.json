@@ -1,0 +1,222 @@
+{
+  "faq": {
+    "title": "Ficou com alguma dúvida? Podemos te ajudar",
+    "expandedIndex": 4,
+    "items": [
+      {
+        "question": "O que é a Quallity Pró Saúde?",
+        "answer": "É uma operadora de planos de saúde de Brasília. Seus beneficiários têm acesso à rede de atendimento de acordo com a cobertura e a abrangência do plano contratado.",
+        "url": "/nossa-historia/"
+      },
+      {
+        "question": "A Quallity cobra coparticipação?",
+        "answer": "Os planos com coparticipação preveem um valor associado à utilização de determinados serviços. Consulte a tabela e as condições do seu contrato para saber quando há cobrança.",
+        "url": "/coparticipacao/"
+      },
+      {
+        "question": "O que é um plano completo?",
+        "answer": "Aqui, a expressão se refere a um plano que combina atendimento ambulatorial e hospitalar. Consulte no contrato se há obstetrícia, quais prestadores atendem o seu plano e qual é a abrangência geográfica.",
+        "url": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude-1/segmentacao-assistencial"
+      },
+      {
+        "question": "O que é um plano ambulatorial?",
+        "answer": "É o plano voltado a consultas, exames, terapias e outros procedimentos de assistência ambulatorial, conforme a cobertura contratada. A segmentação hospitalar é a que prevê internações.",
+        "url": "https://www.gov.br/ans/pt-br/assuntos/contratacao-e-troca-de-plano/dicas-de-como-escolher-um-plano-de-saude-1/segmentacao-assistencial"
+      },
+      {
+        "question": "O que são carências?",
+        "answer": "São os períodos de espera previstos para começar a utilizar determinadas coberturas após a contratação do plano. Os prazos que se aplicam ao seu caso constam no contrato.",
+        "url": "https://www.gov.br/ans/pt-br/assuntos/consumidor/carencia"
+      },
+      {
+        "question": "Como comunico fraude ou abuso?",
+        "answer": "Registre seu relato no Canal de Denúncia da Quallity. Você pode optar pelo anonimato e descrever o ocorrido para análise pelo setor responsável.",
+        "url": "/compliance/registro/"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Precisa de ajuda? Envie uma mensagem",
+    "officialForm": "/contatos/#institucional",
+    "fields": [
+      "Perfil do cliente",
+      "Nome",
+      "E-mail",
+      "Telefone",
+      "Cidade/Estado",
+      "Mensagem"
+    ],
+    "profiles": [
+      "Sou cliente beneficiário",
+      "Sou cliente empresa",
+      "Sou corretor",
+      "Sou credenciado",
+      "Nenhuma das anteriores"
+    ],
+    "membershipNumberIfOfficial": [
+      "Sou cliente beneficiário",
+      "Sou cliente empresa",
+      "Sou credenciado"
+    ],
+    "sac": {
+      "name": "SAC 24h",
+      "number": "0800 960 4401",
+      "href": "tel:08009604401"
+    },
+    "ouvidoria": {
+      "name": "Ouvidoria",
+      "number": "(61) 3044-4410",
+      "href": "tel:+556130444410",
+      "email": "ouvidoria@quallityprosaude.com.br",
+      "hours": "Segunda a sexta, das 9h às 17h"
+    }
+  },
+  "directory": {
+    "title": "Confira a rede credenciada do seu plano",
+    "labels": {
+      "PS": "Pronto-socorro",
+      "PA": "Pronto-atendimento",
+      "IN": "Internações",
+      "MA": "Maternidade",
+      "AM": "Ambulatorial"
+    },
+    "fields": [
+      [
+        "CPF"
+      ],
+      [
+        "Nome do plano"
+      ],
+      [
+        "UF",
+        "Cidade",
+        "Bairro"
+      ],
+      [
+        "Tipo de serviço",
+        "Especialidade"
+      ]
+    ],
+    "source": "https://facgeo.quallity.srv.br/",
+    "updates": "https://facgeo.quallity.srv.br/Home/SubstituicaoPrestadores",
+    "resultFields": [
+      "Nome do prestador",
+      "Telefone",
+      "Localização",
+      "Siglas",
+      "Razão social",
+      "CNPJ",
+      "Especialidades",
+      "Endereço",
+      "Contatos",
+      "Visualizar no mapa"
+    ],
+    "note": "O exemplo da prancha contém um telefone fictício e não constitui um diretório."
+  },
+  "publications": {
+    "hero": "Fique informado!",
+    "expandedIndex": 0,
+    "groups": [
+      {
+        "name": "Índice de Desempenho da Saúde Suplementar – IDSS",
+        "data": "publicacoes.json#idss"
+      },
+      {
+        "name": "Demonstrações Contábeis",
+        "data": "publicacoes.json#financeiras"
+      },
+      {
+        "name": "Guias TISS",
+        "items": [
+          {
+            "title": "Guias TISS · Portal do credenciado",
+            "url": "https://webplan.quallity.srv.br/GuiasTISS/Logon?tipodeacesso=22"
+          },
+          {
+            "title": "Padrão TISS · Documentação oficial da ANS",
+            "url": "https://www.gov.br/ans/pt-br/assuntos/prestadores/padrao-para-troca-de-informacao-de-saude-suplementar-2013-tiss"
+          }
+        ]
+      },
+      {
+        "name": "Reajustes",
+        "items": [
+          {
+            "title": "Plano Ambulatorial e Hospitalar · 2026",
+            "url": "/assets/documentos/reajustes/plano-ambulatorial-e-hospitalar-2026.pdf"
+          },
+          {
+            "title": "Plano Ambulatorial e Hospitalar · 2025",
+            "url": "/assets/documentos/reajustes/plano-ambulatorial-e-hospitalar-2025.pdf"
+          },
+          {
+            "title": "Plano Ambulatorial e Hospitalar · 2024",
+            "url": "/assets/documentos/reajustes/plano-ambulatorial-e-hospitalar-2024.pdf"
+          },
+          {
+            "title": "Plano Ambulatorial · 2023",
+            "url": "/assets/documentos/reajustes/plano-ambulatorial-2023.pdf"
+          },
+          {
+            "title": "Plano Hospitalar · 2023",
+            "url": "/assets/documentos/reajustes/plano-hospitalar-2023.pdf"
+          },
+          {
+            "title": "Consulte os reajustes e os documentos anuais",
+            "url": "/reajustes/"
+          }
+        ]
+      },
+      {
+        "name": "Atualizações de rede credenciada",
+        "items": [
+          {
+            "title": "Prestadores substituídos",
+            "url": "https://facgeo.quallity.srv.br/Home/SubstituicaoPrestadores"
+          }
+        ]
+      },
+      {
+        "name": "Reembolso",
+        "items": [
+          {
+            "title": "Falar com a equipe de reembolso",
+            "url": "mailto:reembolso@quallityprosaude.com.br"
+          },
+          {
+            "title": "Orientações sobre reembolso no SAC",
+            "url": "tel:08009604401"
+          }
+        ]
+      }
+    ]
+  },
+  "careers": {
+    "hero": "Trabalhe numa ampla rede de atendimento no DF!",
+    "storiesTitle": "Conheça histórias inspiradoras com a Quallity",
+    "storyPoster": "historias-brasilia.webp",
+    "storyVideo": null,
+    "jobsTitle": "Confira as vagas e faça parte desse time que só cresce.",
+    "searchLabel": "Pesquise o nome da vaga",
+    "columns": [
+      "Nome da vaga",
+      "Setor",
+      "Local de atuação"
+    ],
+    "jobDetails": [
+      "Descrição da vaga",
+      "Quero me inscrever"
+    ],
+    "officialCompany": "https://br.linkedin.com/company/quallityprosaude",
+    "jobs": [],
+    "note": "O XD contém imagem estática com ícone reproduzir e vagas de exemplo em lorem ipsum. A vaga de assistente administrativo localizada já encerrou. A página de empresa e seu menu de recrutamento são destinos verificáveis.",
+    "officialFormFields": [
+      "Nome",
+      "E-mail",
+      "Telefone",
+      "Cidade/Estado",
+      "Área pretendida",
+      "Currículo"
+    ]
+  }
+}

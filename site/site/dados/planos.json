@@ -1,0 +1,102 @@
+{
+  "cards": [
+    {
+      "id": "ambulatorial",
+      "titulo": "Ambulatorial",
+      "foto": "plano-ambulatorial.webp",
+      "alt": "Paciente em consulta ambulatorial",
+      "descricao": "Os planos ambulatoriais possuem uma ampla cobertura de clínicas e laboratórios, além de possuir atendimento urgência/emergência 12h.",
+      "cobertura": "Consultas, exames, procedimentos sem limites de utilização e urgência/emergência até 12 horas."
+    },
+    {
+      "id": "completo",
+      "titulo": "Completo",
+      "foto": "plano-completo.webp",
+      "alt": "Profissional de saúde acompanha criança em leito hospitalar",
+      "descricao": "O plano completo é para aqueles que buscam uma ampla cobertura de hospitais e assistência 24h.",
+      "cobertura": "Cirurgias, internação, obstetrícia, consultas, exames, procedimentos sem limites de utilização e urgência/emergência até 24 horas."
+    },
+    {
+      "id": "odontologico",
+      "titulo": "Odontológico",
+      "foto": "plano-familiar-odonto.webp",
+      "alt": "Dentista mostra um modelo odontológico a uma família",
+      "descricao": "O plano odontológico oferece uma rede abrangente de serviços a um valor acessível, proporcionando segurança e proteção completa para sua saúde bucal.",
+      "cobertura": "Urgência/emergência, radiologia, consultas, ortodontia, dentística, cirurgias, odontopediatria, periodontia, endodontia e prótese dental."
+    }
+  ],
+  "empresarial": {
+    "ordem": ["hero", "beneficios", "planos", "ofertaOdonto", "fechamento"],
+    "hero": {
+      "destaque": "Seus colaboradores merecem o melhor",
+      "complemento": "atendimento e cuidado do Distrito Federal.",
+      "foto": "plano-empresarial-hero.webp",
+      "alt": "Profissional sorrindo em seu ambiente de trabalho",
+      "acao": "Quero cotar"
+    },
+    "beneficios": {
+      "titulo": "Qual a vantagem de ter a Quallity na sua empresa?",
+      "colunas": [
+        ["Medicina ocupacional", "Atendimento pré-hospitalar (UTI móvel)", "Telemedicina", "Menor reajuste do mercado"],
+        ["Aumentar a relevância da sua empresa", "Desconto especial em farmácias", "Rede referência de atendimento", "Reter, atrair e motivar funcionários"]
+      ],
+      "acao": "Quero cotar"
+    },
+    "planos": {"titulo":"Conheça nossos planos", "itens":["ambulatorial","completo","odontologico"], "rotuloCobertura":"Cobertura", "acaoPorCard":"Cotar plano", "corOriginal":"#b61e30"},
+    "ofertaOdonto": {
+      "titulo":"Satisfação completa, por um valor que se ajusta ao orçamento da sua empresa!",
+      "texto":"Na contratação do plano de saúde, o seu colaborador paga R$ 22,90 a mais para ter o plano odontológico.",
+      "valorAdicionalCentavos":2290,
+      "foto":"plano-add-odonto.webp",
+      "alt":"Homem de camisa vermelha aponta para a oferta"
+    },
+    "fechamento":{"titulo":"Proporcione saúde e bem-estar para os seus colaboradores.","foto":"plano-equipe.webp","alt":"Colaboradora em seu ambiente de trabalho","acao":"Quero cotar"},
+    "correcoes":["Texto da faixa de odonto voltado ao CNPJ e ao colaborador.","Destacar o rótulo Cobertura em cada card.","Incluir uma ação de cotação na base de cada card."]
+  },
+  "adesao": {
+    "ordem": ["hero", "beneficios", "planos", "ofertaOdonto", "fechamento"],
+    "hero": {
+      "destaque": "Você merece a tranquilidade",
+      "complemento": "de um plano que se preocupa com o seu bem-estar.",
+      "foto": "plano-adesao-hero.webp",
+      "alt": "Pai brinca com a filha ao ar livre",
+      "acao": "Quero cotar"
+    },
+    "beneficios": {
+      "titulo":"A Quallity é o plano certo para você!",
+      "colunas":[["Desconto especial em farmácias", "Atendimento pré-hospitalar (UTI móvel)", "Menor reajuste do mercado"],["Telemedicina", "Rede referência de atendimento", "Mais de 20 anos de mercado"]],
+      "acao":"Quero cotar"
+    },
+    "planos":{"titulo":"Conheça nossos planos","itens":["ambulatorial","completo","odontologico"],"rotuloCobertura":"Cobertura","corOriginal":"#fa7274"},
+    "ofertaOdonto":{"titulo":"Satisfação completa, por um valor que cabe no seu bolso!","texto":"Na contratação do plano de saúde, o seu plano odontológico sai por","valorExibido":"*R$22,90","valorAdicionalCentavos":2290,"foto":"plano-add-odonto.webp","alt":"Homem de camisa vermelha aponta para a oferta"},
+    "fechamento":{"titulo":"Cuide da sua saúde, sem se preocupar com grandes reajustes.","foto":"plano-adesao-atendimento.webp","alt":"Mulher sorrindo em ambiente profissional","acao":"Quero cotar"},
+    "correcoes":["Manter o texto da oferta do plano odontológico desta página."]
+  },
+  "odontologico": {
+    "ordem":["hero","beneficios","aparelho","coberturas","fechamento"],
+    "hero":{"titulo":"Cuide da sua saúde bucal com qualidade e uma ampla rede de atendimento no DF.","foto":"plano-dentista-protegida.webp","alt":"Dentista com máscara cobrindo boca e nariz durante atendimento","acao":"Quero cotar"},
+    "beneficios":{"titulo":"Por que ter um plano odontológico?","colunas":[["Acesso a cuidados de qualidade","Prevenção de problemas dentários","Cobertura abrangente"],["Emergência e Urgência 24h","Economia financeira","Bem-estar geral"]]},
+    "aparelho":{"titulo":"Aqui você ganha seu aparelho dental!","texto":"Na contratação do plano odontológico, você ganha a documentação de Ortodontia + colocação do aparelho de metal!","foto":"plano-aparelho-odonto.webp","alt":"Mulher sorri mostrando seu aparelho dental","acao":"Quero cotar"},
+    "coberturas":{"titulo":"Conheça a cobertura do plano odontológico","colunas":[["Urgência/Emergência","Radiologia","Consultas","Dentística"],["Cirurgias","Odontopediatria","Periodontia","Prótese Dental"]],"acao":"Quero cotar"},
+    "fechamento":{"titulo":"Cuide da sua saúde, sem se preocupar com grandes reajustes.","foto":"plano-familiar-odonto.webp","alt":"Família conversa com dentista","acao":"Quero cotar"},
+    "correcoes":["Trocar a fotografia principal por uma dentista com a máscara na posição correta.","Escolher ícones relativos a cada benefício e à respectiva especialidade da cobertura."]
+  },
+  "simule": {
+    "ordem":["hero","formularios","chamada","oferta"],
+    "hero":{"titulo":"Seu plano de saúde 100% brasiliense","texto":"Um sistema de saúde que se compromete com o seu bem-estar!","foto":"plano-cotacao-hero.webp","alt":"Família de três pessoas sorrindo"},
+    "formularios":{
+      "titulo":"Preencha o formulário abaixo e faça uma cotação com o corretor.",
+      "fisica":{"titulo":"Pessoa física","campos":["Nome","E-mail","Telefone","Idade"],"acao":"Quero cotar"},
+      "juridica":{"titulo":"Pessoa jurídica","campos":["CNPJ","Nome da empresa","Telefone","Já possui plano de saúde? (sim/não)","E-mail","Número de vidas (quantidade de colaboradores)"],"acao":"Quero cotar"}
+    },
+    "chamada":"Queremos entregar cuidado de qualidade com preço justo para você!",
+    "oferta":{"titulo":"Planos a partir de","valorExibido":"R$ 109,25","valorInicialCentavos":10925,"texto":"Somos o plano de saúde ao seu alcance!","foto":"plano-cotacao-oferta.webp","alt":"Mulher sorrindo em fundo vermelho","acao":"Quero cotar"},
+    "correcoes":["Utilizar pessoa diferente na faixa de preço final em relação ao anúncio de plano odontológico."]
+  },
+  "notasParaIntegracao":[
+    "Os valores são os publicados no layout de referência. Ele não identifica vigência dos preços, critérios de elegibilidade ou cálculo de mensalidade conforme o perfil.",
+    "O asterisco antecede o valor na arte de adesão, mas a prancha não exibe uma nota explicando seu significado.",
+    "O formulário publicado é uma solicitação de cotação com o corretor. A prancha não contém cálculo automático nem resultado de simulação na tela.",
+    "As pranchas e seus comentários ficaram legíveis na grade. A vista de execução individual exibiu erro de renderização, impedindo confirmar por clique o destino técnico ou integração das submissões. A ação ‘Quero cotar’ indica a tela Simule seu Plano. Dentro da tela, a ação no banner final indica retorno aos formulários como implementação compatível."
+  ]
+}
